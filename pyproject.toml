@@ -3,7 +3,7 @@ name = "quant-market-briefing"
 version = "0.1.0"
 description = "Frozen-evidence U.S. market research and Chinese briefing producer"
 requires-python = ">=3.11,<3.14"
-dependencies = ["jsonschema>=4.23,<5", "exchange-calendars>=4.5,<5", "filelock>=3.16,<4", "tzdata>=2024.1"]
+dependencies = ["jsonschema>=4.23,<5", "exchange-calendars>=4.5,<5", "filelock>=3.16,<5", "tzdata>=2024.1"]
 [dependency-groups]
 dev = [
     "editables>=0.5,<1",
